@@ -9,6 +9,7 @@
     <!--dt-->
     <project name="android_device_xiaomi_sdm660-common" path="device/xiaomi/sdm660-common" remote="lineageos-sdm660"/>
     <project name="android_device_xiaomi_clover" path="device/xiaomi/clover" remote="lineageos-sdm660"/>
+    <project name="android_device_xiaomi_nitrogen" path="device/xiaomi/nitrogen" remote="lineageos-sdm660"/>
     <project name="android_device_xiaomi_twolip" path="device/xiaomi/twolip" remote="lineageos-sdm660"/>
     <project name="android_device_xiaomi_whyred" path="device/xiaomi/whyred" remote="lineageos-sdm660"/>
     <project name="android_device_xiaomi_wayne" path="device/xiaomi/wayne" remote="lineageos-sdm660"/>
@@ -21,6 +22,7 @@
     <!--Vendor Tree-->
     <project name="proprietary_vendor_xiaomi_sdm660-common" path="vendor/xiaomi/sdm660-common" remote="lineageos-sdm660"/>
     <project name="proprietary_vendor_xiaomi_clover" path="vendor/xiaomi/clover" remote="lineageos-sdm660" />
+    <project name="proprietary_vendor_xiaomi_nitrogen" path="vendor/xiaomi/nitrogen" remote="lineageos-sdm660" />
     <project name="proprietary_vendor_xiaomi_twolip" path="vendor/xiaomi/twolip" remote="lineageos-sdm660" />
     <project name="proprietary_vendor_xiaomi_whyred" path="vendor/xiaomi/whyred" remote="lineageos-sdm660" />
     <project name="proprietary_vendor_xiaomi_wayne" path="vendor/xiaomi/wayne" remote="lineageos-sdm660" />
