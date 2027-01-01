@@ -21,7 +21,7 @@
 | Xiaomi Redmi Note 6 Pro | `twolip`         | :white_check_mark:                              | :white_check_mark: | :x:                | :x:            | :white_check_mark: | Onelots               |
 | Xiaomi Mi 6X            | `wayne`          | :white_check_mark:                              | :white_check_mark: | :x:                | :x:            | :white_check_mark: | Onelots               |
 | Xiaomi Mi Pad 4         | `clover`         | :x:<br><sub>Never brought up on LineageOS</sub> | :x:                | :x:                | :x:            | :white_check_mark: | Onelots               |
-| Xiaomi Mi Max 3         | `nitrogen`       | :x:<br><sub>Never brought up on LineageOS</sub> | :x:                | :x:                | :x:            | :x:            | Onelots               |
+| Xiaomi Mi Max 3         | `nitrogen`       | :x:<br><sub>Never brought up on LineageOS</sub> | :x:                | :x:                | :x:            | :white_check_mark: | Onelots               |
 
 # Pushed to LineageOS Gerrit :
 
