@@ -15,7 +15,7 @@
 | -------------------------| ------------------| :-----------------------------------------------:| :------------------:| :------------------:| :--------------:| :--------------:| -----------------------|
 | Xiaomi Mi 8 Lite        | `platina`        | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :x:            | Onelots               |
 | Xiaomi Mi Note 3        | `jason`          | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :x:            | Onelots, Nanhumly     |
-| Xiaomi Mi A2            | `jasmine_sprout` | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :x:            | Mikeioannina, Onelots |
+| Xiaomi Mi A2            | `jasmine_sprout` | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :x:<br><sub>Built, not tested yet</sub> | Mikeioannina, Onelots |
 | Xiaomi Redmi Note 7     | `lavender`       | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :x:            | Onelots, Coptan       |
 | Xiaomi Redmi Note 5 Pro | `whyred`         | :white_check_mark:                              | :white_check_mark: | :x:                | :x:            | :x:            | Onelots               |
 | Xiaomi Redmi Note 6 Pro | `twolip`         | :white_check_mark:                              | :white_check_mark: | :x:                | :x:            | :x:            | Onelots               |
@@ -43,4 +43,4 @@ Manifests for building can be found there :
 [Lineage 21](https://github.com/lineageos-sdm660/.github/blob/main/sdm660-21.xml)  
 [Lineage 22.2](https://github.com/lineageos-sdm660/.github/blob/main/sdm660-22.2.xml)  
 [Lineage 23.2](https://github.com/lineageos-sdm660/.github/blob/main/sdm660-23.2.xml)  
-[Lineage 24.0](https://github.com/lineageos-sdm660/.github/blob/main/sdm660-2.xml)  
+[Lineage 24.0](https://github.com/lineageos-sdm660/.github/blob/main/sdm660-24.0.xml)  
