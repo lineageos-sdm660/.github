@@ -13,7 +13,7 @@
 
 | Device                  | Codename         | LineageOS 20                                    | LineageOS 21       | LineageOS 22.2     | LineageOS 23.2 | LineageOS 24.0 | Owner                 |
 | -------------------------| ------------------| :-----------------------------------------------:| :------------------:| :------------------:| :--------------:| :--------------:| -----------------------|
-| Xiaomi Mi 8 Lite        | `platina`        | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :x:<br><sub>Built, not tested yet</sub> | Onelots               |
+| Xiaomi Mi 8 Lite        | `platina`        | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :white_check_mark: | Onelots               |
 | Xiaomi Mi Note 3        | `jason`          | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :x:<br><sub>Built, not tested yet</sub> | Onelots, Nanhumly     |
 | Xiaomi Mi A2            | `jasmine_sprout` | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :x:<br><sub>Built, not tested yet</sub> | Mikeioannina, Onelots |
 | Xiaomi Redmi Note 7     | `lavender`       | :white_check_mark:                              | :white_check_mark: | :white_check_mark: | :x:            | :white_check_mark: | Onelots, Coptan       |
